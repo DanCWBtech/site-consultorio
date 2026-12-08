@@ -41,7 +41,7 @@ AREAS = [
 <p>Na maior parte dos casos, o tratamento segue três etapas:</p>
 <ol>
 <li><strong>Preparo ortodôntico:</strong> o ortodontista alinha os dentes em relação aos próprios ossos, preparando a mordida para a nova posição dos maxilares.</li>
-<li><strong>Cirurgia:</strong> os ossos são reposicionados e fixados com placas e parafusos de titânio, em ambiente hospitalar.</li>
+<li><strong>Cirurgia:</strong> os ossos são reposicionados e fixados com placas e parafusos de titânio, no centro cirúrgico do hospital, com anestesia geral.</li>
 <li><strong>Finalização ortodôntica:</strong> o ortodontista faz os ajustes finos da oclusão.</li>
 </ol>
 <p>O cirurgião e o ortodontista trabalham sobre o mesmo planejamento e mantêm comunicação ao longo de todo o tratamento: definem juntos o momento da cirurgia, os movimentos dos maxilares e a oclusão final, usando modelos digitais dos dentes como referência comum.</p>
@@ -51,7 +51,7 @@ AREAS = [
 <p>O objetivo do planejamento virtual é aumentar a previsibilidade e permitir que o paciente compreenda o que será feito. Saiba mais em <a href="/tecnologia-e-planejamento/">Tecnologia e planejamento</a>.</p>
 """),
             ("Pré e pós-operatório", """
-<p>A cirurgia é realizada em <a href="/sedacao-e-ambiente-hospitalar/">ambiente hospitalar</a>, sob anestesia geral. Antes dela são feitos exames de imagem, exames pré-operatórios e a avaliação clínica. No pós-operatório, o acompanhamento inclui controle de inchaço e dor, orientações de alimentação, higiene e retorno às atividades, além das consultas de revisão com o cirurgião e com o ortodontista. A evolução varia de paciente para paciente e é acompanhada de perto até a estabilização.</p>
+<p>A cirurgia é feita no centro cirúrgico do Hospital São Lucas, com anestesia geral e internação curta. Veja a diferença entre as formas de anestesia em <a href="/sedacao-e-ambiente-hospitalar/">Anestesia e sedação</a>. Antes dela são feitos exames de imagem, exames pré-operatórios e a avaliação clínica. No pós-operatório, o acompanhamento inclui controle de inchaço e dor, orientações de alimentação, higiene e retorno às atividades, além das consultas de revisão com o cirurgião e com o ortodontista. A evolução varia de paciente para paciente e é acompanhada de perto até a estabilização.</p>
 """),
             ("Casos complexos e reoperações", """
 <p>Assimetrias acentuadas, deformidades associadas a síndromes ou a traumas antigos e pacientes que já passaram por cirurgia ortognática com resultado insatisfatório exigem avaliação detalhada. Quando indicada, a reoperação é planejada a partir do diagnóstico do que precisa ser corrigido.</p>
@@ -126,7 +126,7 @@ AREAS = [
 <p>Nem toda dor perto do ouvido vem da ATM. Problemas nos dentes, no ouvido, nos seios da face, nevralgias e alguns tipos de dor de cabeça podem causar dor na mesma região, e a avaliação serve também para diferenciar essas causas.</p>
 """),
             ("Bruxismo e apertamento", """
-<p>O bruxismo pode acontecer durante o sono ou em vigília, quando a pessoa aperta os dentes ao longo do dia sem perceber. O apertamento em vigília é um fator importante de sobrecarga muscular. O consultório está desenvolvendo um <a href="/#app">aplicativo para os pacientes</a> que lembra de manter os dentes separados ao longo do dia e registra a dor e o sono entre as consultas.</p>
+<p>O bruxismo pode acontecer durante o sono ou em vigília, quando a pessoa aperta os dentes ao longo do dia sem perceber. O apertamento em vigília é um fator importante de sobrecarga muscular. O consultório está desenvolvendo um aplicativo para os pacientes que lembra de manter os dentes separados ao longo do dia e registra a dor e o sono entre as consultas.</p>
 """),
             ("Casos persistentes ou refratários", """
 <p>Pacientes que já passaram por vários tratamentos sem melhora precisam de reavaliação do diagnóstico desde o início: revisão dos exames, identificação de fatores que mantêm a dor e investigação de outras causas de dor orofacial. O tratamento é então redefinido a partir dessa nova avaliação.</p>
@@ -149,8 +149,8 @@ AREAS = [
         "menu": "Trauma Facial e Fraturas",
         "titulo": "Trauma Facial e Fraturas dos Maxilares",
         "seo_titulo": "Trauma Facial e Fratura de Mandíbula em Curitiba | Dr. Daniel Bonato Negrelle",
-        "descricao": "Avaliação e tratamento cirúrgico do trauma facial em Curitiba: fratura de mandíbula, fraturas da maxila e do esqueleto facial, com redução e fixação em ambiente hospitalar.",
-        "resumo": "Tratamento das fraturas de mandíbula, da maxila e do esqueleto facial, com atuação em ambiente hospitalar.",
+        "descricao": "Avaliação e tratamento cirúrgico do trauma facial em Curitiba: fratura de mandíbula, fraturas da maxila e do esqueleto facial, com redução e fixação no centro cirúrgico.",
+        "resumo": "Tratamento das fraturas de mandíbula, da maxila e do esqueleto facial, com cirurgia no centro cirúrgico do hospital.",
         "procedimento": "Tratamento cirúrgico de fraturas faciais",
         "intro": "O trauma facial está entre as áreas centrais da Cirurgia e Traumatologia Bucomaxilofacial. Fraturas da mandíbula, da maxila e de outros ossos da face exigem avaliação hospitalar, diagnóstico por imagem e tratamento que recupere ao mesmo tempo a função da mordida e a forma da face.",
         "secoes": [
@@ -170,10 +170,10 @@ AREAS = [
 <p>Dor ao mastigar, mordida que “não encaixa” como antes, dificuldade para abrir a boca, inchaço, hematoma, dormência no lábio ou na face e degraus palpáveis no osso são sinais que exigem avaliação com exame de imagem, em geral a tomografia computadorizada.</p>
 """),
             ("Avaliação e planejamento", """
-<p>O tratamento começa no ambiente hospitalar, com avaliação clínica e tomografia da face. O planejamento define se a fratura pode ser tratada de forma conservadora ou se precisa de cirurgia, qual acesso será usado e como restabelecer a oclusão, que é a principal referência para reposicionar os ossos dos maxilares.</p>
+<p>O tratamento começa com avaliação clínica e tomografia da face. O planejamento define se a fratura pode ser tratada de forma conservadora ou se precisa de cirurgia, qual acesso será usado e como restabelecer a oclusão, que é a principal referência para reposicionar os ossos dos maxilares.</p>
 """),
             ("Redução e fixação", """
-<p>Quando a cirurgia é indicada, ela é realizada em ambiente hospitalar. Os fragmentos ósseos são reposicionados (redução) e mantidos no lugar com placas e parafusos de titânio (fixação). O objetivo é a recuperação anatômica, com a forma da face restabelecida, funcional, com a abertura e os movimentos da boca, e oclusal, com a mordida na posição correta.</p>
+<p>Quando a cirurgia é indicada, ela é feita no centro cirúrgico do hospital, com anestesia geral. Os fragmentos ósseos são reposicionados (redução) e mantidos no lugar com placas e parafusos de titânio (fixação). O objetivo é a recuperação anatômica, com a forma da face restabelecida, funcional, com a abertura e os movimentos da boca, e oclusal, com a mordida na posição correta.</p>
 """),
             ("Recuperação", """
 <p>O pós-operatório envolve dieta adaptada, cuidados de higiene, controle da dor e consultas de revisão com exames de controle. O retorno à mastigação normal é gradual e orientado conforme a consolidação óssea.</p>
@@ -232,8 +232,8 @@ AREAS = [
             ("Outros procedimentos de cirurgia oral", """
 <p>Além dos sisos, a cirurgia oral inclui a remoção de outros dentes impactados e extrações de maior complexidade. Lesões que exigem investigação são tratadas em <a href="/patologias-dos-maxilares/">Patologias dos maxilares</a>.</p>
 """),
-            ("Consultório, sedação ou ambiente hospitalar", """
-<p>A escolha do local e da forma de anestesia é individualizada. Ela considera o número e a posição dos dentes, a duração estimada da cirurgia, as condições de saúde e o grau de ansiedade de cada paciente. Muitos casos são resolvidos com anestesia local. Quando indicado, a cirurgia é feita com sedação endovenosa, conduzida por médico anestesiologista em ambiente hospitalar, no Hospital São Lucas, onde fica o consultório. Saiba mais em <a href="/sedacao-e-ambiente-hospitalar/">Sedação e ambiente hospitalar</a>.</p>
+            ("Anestesia local, sedação ou anestesia geral", """
+<p>A escolha do local e da forma de anestesia é individualizada. Ela considera o número e a posição dos dentes, a duração estimada da cirurgia, as condições de saúde e o grau de ansiedade de cada paciente. Muitos casos são resolvidos com anestesia local. Para pacientes ansiosos ou cirurgias mais longas, a cirurgia pode ser feita no consultório com sedação endovenosa, conduzida por médico anestesiologista. Os casos de maior porte vão para o centro cirúrgico do hospital. Saiba mais em <a href="/sedacao-e-ambiente-hospitalar/">Anestesia e sedação</a>.</p>
 """),
             ("Recuperação", """
 <p>No pós-operatório, inchaço e desconforto nos primeiros dias são esperados e controlados com medicação e orientações de alimentação, higiene e repouso. As consultas de revisão acompanham a cicatrização.</p>
@@ -244,7 +244,7 @@ AREAS = [
             ("Preciso tirar os quatro sisos de uma vez?", "Depende da indicação de cada dente, do planejamento e da preferência do paciente. Muitas vezes os quatro são removidos na mesma cirurgia, mas isso é definido na avaliação."),
             ("Por que pedir tomografia antes de tirar o siso?", "Quando a radiografia panorâmica mostra o siso próximo ao nervo alveolar inferior ou ao seio maxilar, a tomografia mostra essa relação em três dimensões e permite planejar a técnica com mais segurança."),
             ("O lábio pode ficar dormente depois da cirurgia?", "A alteração de sensibilidade é uma complicação possível quando as raízes estão próximas ao nervo. O risco é avaliado na tomografia e explicado antes da cirurgia, e o planejamento busca reduzi-lo."),
-            ("Posso tirar os sisos com sedação?", "Quando indicado, sim. A sedação é endovenosa, conduzida por médico anestesiologista em ambiente hospitalar. Ela é considerada conforme a complexidade da cirurgia, as condições de saúde e o grau de ansiedade do paciente, e a indicação é discutida na avaliação."),
+            ("Posso tirar os sisos com sedação?", "Sim. A sedação é endovenosa, feita por médico anestesiologista no próprio consultório, e o paciente vai para casa no mesmo dia, com acompanhante. Ela é considerada conforme a complexidade da cirurgia, as condições de saúde e o grau de ansiedade do paciente, e a indicação é discutida na avaliação."),
             ("Quantos dias de atestado depois de tirar o siso?", "Depende da complexidade da cirurgia, de quantos dentes são removidos e do tipo de atividade do paciente. O período de afastamento é definido pelo cirurgião, e o atestado é emitido conforme o procedimento realizado."),
             ("Quanto tempo dura a recuperação?", "O inchaço costuma ser maior entre o segundo e o terceiro dia e diminui ao longo da primeira semana. A recuperação varia conforme a complexidade da cirurgia."),
         ],
@@ -294,7 +294,7 @@ AREAS = [
 <p>Na região da frente, a estética depende não só da coroa, mas também da gengiva e do osso ao redor do implante. Por isso, a posição do implante é planejada com ainda mais cuidado, e pode ser necessário reconstruir osso ou gengiva. Quando indicado, uma prótese provisória mantém a estética durante a cicatrização, até a instalação da prótese definitiva.</p>
 """),
             ("Conforto durante a cirurgia", """
-<p>Cirurgias mais extensas, como reconstruções ósseas e a instalação de vários implantes, podem ser realizadas, quando indicado, com sedação endovenosa conduzida por médico anestesiologista em ambiente hospitalar. Saiba mais em <a href="/sedacao-e-ambiente-hospitalar/">Sedação e ambiente hospitalar</a>.</p>
+<p>Cirurgias mais extensas, como reconstruções ósseas e a instalação de vários implantes, podem ser feitas no consultório com sedação endovenosa, conduzida por médico anestesiologista. Saiba mais em <a href="/sedacao-e-ambiente-hospitalar/">Anestesia e sedação</a>.</p>
 """),
         ],
         "faq": [
@@ -417,45 +417,45 @@ TECNOLOGIA = {
 
 SEDACAO = {
     "slug": "sedacao-e-ambiente-hospitalar",
-    "menu": "Sedação e Ambiente Hospitalar",
-    "titulo": "Sedação e Ambiente Hospitalar",
-    "seo_titulo": "Cirurgia com Sedação e em Ambiente Hospitalar em Curitiba | Dr. Daniel Bonato Negrelle",
-    "descricao": "Cirurgia bucomaxilofacial e de sisos em Curitiba com sedação endovenosa conduzida por médico anestesiologista, em ambiente hospitalar. Consultório dentro do Hospital São Lucas.",
-    "resumo": "Quando indicado, sedação endovenosa com médico anestesiologista, em ambiente hospitalar.",
-    "procedimento": "Cirurgia bucomaxilofacial com sedação ou em ambiente hospitalar",
-    "cta": "Conhecer as opções de sedação para o procedimento",
-    "intro": "Cirurgia com conforto e segurança. O consultório fica dentro do Hospital São Lucas, em Curitiba. Quando indicado, procedimentos são realizados com sedação endovenosa, conduzida por médico anestesiologista, em ambiente hospitalar, de acordo com a complexidade da cirurgia e as necessidades de cada paciente.",
+    "menu": "Anestesia e Sedação",
+    "titulo": "Anestesia local, sedação e anestesia geral",
+    "seo_titulo": "Cirurgia de Siso com Sedação em Curitiba | Dr. Daniel Bonato Negrelle",
+    "descricao": "Cirurgia bucomaxilofacial e de sisos em Curitiba com anestesia local ou sedação endovenosa feita por médico anestesiologista no consultório, dentro do Hospital São Lucas. Anestesia geral no centro cirúrgico para cirurgias de maior porte.",
+    "resumo": "Anestesia local ou sedação no consultório; anestesia geral no centro cirúrgico só para as cirurgias de maior porte.",
+    "procedimento": "Cirurgia bucomaxilofacial com sedação endovenosa",
+    "cta": "Conversar sobre a anestesia do seu procedimento",
+    "intro": "O consultório fica dentro do Hospital São Lucas, em Curitiba. Isso não quer dizer que toda cirurgia seja feita no centro cirúrgico ou com anestesia geral. A maior parte dos procedimentos acontece no próprio consultório, com anestesia local ou com sedação. O centro cirúrgico fica reservado para as cirurgias de maior porte.",
     "secoes": [
-        ("Como é feita a escolha", """
-<p>A decisão entre anestesia local no consultório e sedação em ambiente hospitalar é individualizada e considera:</p>
+        ("Três formas de anestesia", """
 <ul>
-<li>o procedimento a ser realizado;</li>
-<li>a complexidade da cirurgia;</li>
-<li>a duração estimada;</li>
-<li>as condições clínicas e as medicações em uso;</li>
-<li>o grau de ansiedade do paciente;</li>
-<li>outras necessidades individuais.</li>
+<li><strong>Anestesia local, no consultório.</strong> É a forma mais comum. Só a região da cirurgia fica anestesiada, e o paciente fica acordado. Serve para a maioria das extrações, sisos, implantes e pequenas cirurgias.</li>
+<li><strong>Sedação endovenosa, no consultório.</strong> Um médico anestesiologista aplica a medicação pela veia e acompanha o paciente durante toda a cirurgia. O paciente fica relaxado e sonolento, respira sozinho e costuma lembrar pouco do procedimento. A anestesia local continua sendo feita na região. A alta é no mesmo dia.</li>
+<li><strong>Anestesia geral, no centro cirúrgico do hospital.</strong> O paciente dorme completamente, com intubação, e fica em observação ou internação curta. É usada nas cirurgias de maior porte, como a <a href="/cirurgia-ortognatica/">cirurgia ortognática</a> e o tratamento das <a href="/trauma-facial-fraturas/">fraturas da face</a>.</li>
 </ul>
-<p>Essa avaliação é feita na consulta, junto com o planejamento da cirurgia.</p>
 """),
-        ("Sedação, quando indicada", """
-<p>A sedação é feita por via <strong>endovenosa</strong> e conduzida por <strong>médico anestesiologista</strong>, que acompanha o paciente durante todo o procedimento, em ambiente hospitalar. Ela reduz a ansiedade e torna o procedimento mais confortável, e é considerada principalmente em <a href="/sisos-cirurgia-oral/">cirurgias de sisos</a> e outras cirurgias orais mais extensas, em procedimentos de maior duração e para pacientes muito ansiosos. A indicação e os cuidados antes e depois do procedimento são explicados individualmente.</p>
+        ("Sedação não é anestesia geral", """
+<p>É uma dúvida comum. Na sedação, o paciente não é intubado, continua respirando por conta própria e é monitorado o tempo todo pelo anestesiologista. Ela tira a ansiedade e o desconforto, mas não exige centro cirúrgico nem internação. É indicada principalmente em <a href="/sisos-cirurgia-oral/">cirurgias de sisos</a>, cirurgias orais mais longas, instalação de vários implantes e para pacientes com muito medo.</p>
 """),
-        ("Ambiente hospitalar", """
-<p>Cirurgias de maior porte, como a <a href="/cirurgia-ortognatica/">cirurgia ortognática</a> e o tratamento das <a href="/trauma-facial-fraturas/">fraturas da face</a>, são realizadas em ambiente hospitalar, com a estrutura e o suporte apropriados. Como o consultório fica dentro do Hospital São Lucas, consulta, cirurgia e revisões acontecem no mesmo lugar. O mesmo pode ser indicado para cirurgias orais extensas e para pacientes cujas condições de saúde exigem monitoramento hospitalar.</p>
+        ("Por que estar dentro de um hospital faz diferença", """
+<p>Mesmo quando a cirurgia é feita no consultório, estar dentro do Hospital São Lucas traz segurança extra: a estrutura do hospital fica a poucos passos. E, quando a cirurgia precisa de centro cirúrgico, consulta, cirurgia e revisões acontecem no mesmo endereço.</p>
 """),
-        ("Antes e depois do procedimento", """
-<p>Para procedimentos com sedação ou em hospital, podem ser solicitados exames e uma avaliação pré-operatória. O paciente recebe orientações sobre jejum, medicações e acompanhante, e as consultas de revisão seguem o mesmo acompanhamento das demais cirurgias.</p>
+        ("Como é feita a escolha", """
+<p>A forma de anestesia é decidida na consulta, junto com o planejamento da cirurgia. Pesam o tipo e a duração do procedimento, a saúde e as medicações do paciente e o grau de ansiedade.</p>
+"""),
+        ("Antes e depois", """
+<p>Para sedação ou anestesia geral, o paciente recebe orientações sobre jejum, medicações e acompanhante, e podem ser pedidos exames pré-operatórios. As consultas de revisão seguem o mesmo acompanhamento das demais cirurgias.</p>
 """),
     ],
     "faq": [
-        ("Toda cirurgia de siso precisa de sedação?", "Não. Muitas cirurgias de siso são feitas com anestesia local. A sedação é considerada conforme a complexidade da cirurgia, as condições de saúde e o grau de ansiedade de cada paciente."),
-        ("Tenho muito medo de dentista. Posso pedir sedação?", "Pode e deve comentar isso na avaliação. A ansiedade é um dos fatores considerados na escolha da forma de anestesia e do local do procedimento."),
-        ("Quem faz a sedação?", "Um médico anestesiologista, que conduz a sedação endovenosa e monitora o paciente durante o procedimento, em ambiente hospitalar."),
-        ("Quando a cirurgia precisa ser feita no hospital?", "Cirurgias de maior porte, como a ortognática e o tratamento de fraturas da face, são feitas em ambiente hospitalar. Para outros procedimentos, a indicação depende da complexidade, da duração e das condições de saúde do paciente."),
-        ("Preciso de acompanhante?", "Para procedimentos com sedação ou em ambiente hospitalar, sim. As orientações são passadas antes do procedimento."),
+        ("Toda cirurgia de siso precisa de sedação?", "Não. A maioria é feita só com anestesia local. A sedação é uma opção para quem tem muita ansiedade ou quando a cirurgia é mais longa."),
+        ("A sedação é feita no centro cirúrgico?", "Não. A sedação é feita no próprio consultório, que fica dentro do Hospital São Lucas, por médico anestesiologista. O centro cirúrgico é usado para cirurgias com anestesia geral."),
+        ("Sedação é a mesma coisa que anestesia geral?", "Não. Na sedação o paciente fica relaxado e sonolento, mas respira sozinho, sem intubação, e vai para casa no mesmo dia. Na anestesia geral ele dorme completamente, com intubação, no centro cirúrgico."),
+        ("Tenho muito medo de dentista. Posso pedir sedação?", "Pode e deve comentar isso na avaliação. A ansiedade é um dos fatores considerados na escolha da anestesia."),
+        ("Quem faz a sedação?", "Um médico anestesiologista, que aplica a medicação e monitora o paciente durante todo o procedimento."),
+        ("Quais cirurgias precisam de anestesia geral?", "As de maior porte, como a cirurgia ortognática e o tratamento cirúrgico de fraturas da face. Elas são feitas no centro cirúrgico do Hospital São Lucas."),
+        ("Preciso de acompanhante?", "Para sedação ou anestesia geral, sim. Com anestesia local, em geral não é necessário. As orientações são passadas antes do procedimento."),
     ],
-    "relacionadas": ["sisos-cirurgia-oral", "cirurgia-ortognatica", "trauma-facial-fraturas"],
+    "relacionadas": ["sisos-cirurgia-oral", "implantes-enxertos", "cirurgia-ortognatica"],
 }
 
 
@@ -465,7 +465,7 @@ FAQ_HOME = [
     ("Quando procurar um cirurgião bucomaxilofacial?", "Quando há sisos inclusos ou impactados, dor ou estalos na ATM, uma mordida desalinhada por causa da posição dos ossos, fraturas na face, lesões ou cistos nos maxilares, ou falta de osso para implantes. Muitos pacientes chegam encaminhados pelo dentista ou pelo ortodontista, mas também é possível agendar diretamente."),
     ("Como funciona a avaliação inicial?", "Na primeira consulta são ouvidas as queixas e a história do paciente, e são feitos o exame clínico da face, dos maxilares, da articulação e da boca e a análise dos exames que o paciente já tiver. A partir disso são explicados o diagnóstico provável, os exames que ainda faltam e as alternativas de tratamento."),
     ("Quais exames podem ser solicitados?", "Depende do caso. Os mais comuns são a radiografia panorâmica, a tomografia computadorizada da face ou dos maxilares, a ressonância magnética da ATM, o escaneamento dos dentes e, antes de cirurgias, exames de sangue e avaliação pré-operatória."),
-    ("Quais casos exigem cirurgia em ambiente hospitalar?", "Cirurgias de maior porte, como a cirurgia ortognática e o tratamento de fraturas da face, e procedimentos com sedação endovenosa. Como o consultório fica dentro do Hospital São Lucas, consulta, cirurgia e revisões acontecem no mesmo lugar."),
+    ("Quais cirurgias são feitas no centro cirúrgico?", "As de maior porte, como a cirurgia ortognática e o tratamento de fraturas da face, feitas com anestesia geral. Sisos, implantes e a maioria das cirurgias orais são feitos no consultório, com anestesia local ou sedação. Como o consultório fica dentro do Hospital São Lucas, consulta, cirurgia e revisões acontecem no mesmo lugar."),
     ("Como agendar uma avaliação?", "Pelo celular e WhatsApp (41) 99986-4486. Os botões de agendamento do site abrem a conversa no WhatsApp."),
     ("Onde fica o consultório?", "Dentro do Hospital São Lucas, na Av. João Gualberto, 1946, no Alto da Glória, em Curitiba. O atendimento é de segunda a sexta, das 8h às 12h e das 14h às 18h."),
 ]

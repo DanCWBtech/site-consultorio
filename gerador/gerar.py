@@ -19,7 +19,28 @@ DESTAQUES = ["cirurgia-ortognatica", "dtm-atm-dor-orofacial", "trauma-facial-fra
 OUTRAS = ["sisos-cirurgia-oral", "implantes-enxertos", "patologias-dos-maxilares", "mentoplastia"]
 
 ENDERECO_TXT = f"{ENDERECO['local']} · {ENDERECO['rua']} · {ENDERECO['bairro']}, {ENDERECO['cidade']} – {ENDERECO['uf']}, {ENDERECO['cep']}"
-WA_LINK = f"https://wa.me/{WHATSAPP}"
+from urllib.parse import quote
+MAPA_EMBED = "https://www.google.com/maps?q=Hospital+S%C3%A3o+Lucas,+Av.+Jo%C3%A3o+Gualberto,+1946,+Curitiba&output=embed"
+WA_MSG = "Olá! Gostaria de agendar uma avaliação com o Dr. Daniel."
+WA_LINK = f"https://wa.me/{WHATSAPP}?text={quote(WA_MSG)}"
+
+ASSUNTOS = {
+    "cirurgia-ortognatica": "cirurgia ortognática",
+    "dtm-atm-dor-orofacial": "dor na ATM / DTM",
+    "trauma-facial-fraturas": "trauma facial",
+    "sisos-cirurgia-oral": "cirurgia de siso",
+    "implantes-enxertos": "implantes",
+    "patologias-dos-maxilares": "lesão nos maxilares",
+    "mentoplastia": "mentoplastia",
+    "sedacao-e-ambiente-hospitalar": "cirurgia com sedação",
+}
+
+
+def wa(assunto=None):
+    """Link do WhatsApp com mensagem pronta; o assunto entra na mensagem quando a página é de uma área."""
+    if not assunto:
+        return WA_LINK
+    return f"https://wa.me/{WHATSAPP}?text=" + quote(f"Olá! Gostaria de agendar uma avaliação com o Dr. Daniel sobre {assunto}.")
 
 CONSULTORIO = {
     "@type": "Dentist",
@@ -97,7 +118,7 @@ def cabecalho():
       <a href="/contato/">Contato</a>
     </nav>
     <details class="nav-mob"><summary aria-label="Abrir menu">Menu</summary>
-      <ul>{areas}<li><a href="/sedacao-e-ambiente-hospitalar/">Sedação e ambiente hospitalar</a></li><li><a href="/tecnologia-e-planejamento/">Tecnologia e planejamento</a></li><li><a href="/sobre/">Sobre o Dr. Daniel</a></li><li><a href="/contato/">Contato</a></li></ul>
+      <ul>{areas}<li><a href="/sedacao-e-ambiente-hospitalar/">Anestesia e sedação</a></li><li><a href="/tecnologia-e-planejamento/">Tecnologia e planejamento</a></li><li><a href="/sobre/">Sobre o Dr. Daniel</a></li><li><a href="/contato/">Contato</a></li></ul>
     </details>
   </div>
 </header>"""
@@ -113,7 +134,7 @@ def rodape():
       <a href="tel:{TELEFONE_E164}">{esc(TELEFONE)}</a> · <a href="{WA_LINK}">WhatsApp</a>
     </div>
     <div class="rodape-links">
-      <a href="/sedacao-e-ambiente-hospitalar/">Sedação e ambiente hospitalar</a>
+      <a href="/sedacao-e-ambiente-hospitalar/">Anestesia e sedação</a>
       <a href="/tecnologia-e-planejamento/">Tecnologia e planejamento</a>
       <a href="/sobre/">Sobre</a>
       <a href="/contato/">Contato</a>
@@ -155,6 +176,7 @@ def pagina(caminho, titulo, descricao, corpo, dados=None):
 {corpo}
 </main>
 {rodape()}
+<a class="wa-flutuante" href="{WA_LINK}" aria-label="Agendar pelo WhatsApp">Agendar pelo WhatsApp</a>
 </body>
 </html>
 """
@@ -164,13 +186,13 @@ def pagina(caminho, titulo, descricao, corpo, dados=None):
         f.write(doc)
 
 
-def cta(texto="Entender se este tratamento é indicado para o seu caso"):
+def cta(texto="Entender se este tratamento é indicado para o seu caso", assunto=None):
     return f"""<section class="cta">
   <div class="wrap">
     <h2>{esc(texto)}</h2>
     <p>A avaliação reúne exame clínico, exames de imagem e a conversa sobre as alternativas de tratamento.</p>
-    <a class="btn btn-light" href="{WA_LINK}">Agendar uma avaliação</a>
-    <a class="btn btn-outline" href="tel:{TELEFONE_E164}">Falar com a equipe</a>
+    <a class="btn btn-light" href="{wa(assunto)}">Agendar uma avaliação</a>
+    <a class="btn btn-outline" href="tel:{TELEFONE_E164}">Ligar {esc(TELEFONE)}</a>
   </div>
 </section>"""
 
@@ -222,7 +244,7 @@ def gerar_area(a):
 {faq_html(a['faq'])}
 {relacionadas_html(a['relacionadas'])}
 </div>
-{cta(a.get('cta', 'Entender se este tratamento é indicado para o seu caso'))}"""
+{cta(a.get('cta', 'Entender se este tratamento é indicado para o seu caso'), ASSUNTOS.get(a['slug']))}"""
     dados = [
         {
             "@type": "MedicalWebPage",
@@ -251,13 +273,19 @@ def gerar_home():
     outras = "".join(
         f'<a class="card link" href="/{s}/"><h3>{esc(TODAS[s]["menu"])}</h3><p>{esc(TODAS[s]["resumo"])}</p></a>' for s in OUTRAS
     )
-    corpo = f"""<div class="hero">
+    corpo = f"""<div class="hero hero-foto">
   <div class="wrap">
-    <p class="sobretitulo">{esc(NOME)} · {esc(ESPECIALISTA)} · {esc(CRO)}</p>
+    <p class="sobretitulo">{esc(NOME)} · {esc(CRO)}</p>
     <h1>Cirurgião bucomaxilofacial em Curitiba</h1>
-    <p>Diagnóstico, planejamento e tratamento de casos complexos da face, dos maxilares e da articulação temporomandibular. Consultório dentro do {esc(HOSPITAL)}, com estrutura hospitalar para as cirurgias que precisam dela.</p>
+    <p>Diagnóstico, planejamento e tratamento de casos complexos da face, dos maxilares e da articulação temporomandibular. Consultório dentro do {esc(HOSPITAL)}: as cirurgias de maior porte são feitas no centro cirúrgico do mesmo hospital.</p>
     <a class="btn btn-light" href="{WA_LINK}">Agendar uma avaliação</a>
     <a class="btn btn-outline" href="tel:{TELEFONE_E164}">Ligar {esc(TELEFONE)}</a>
+    <ul class="hero-destaques">
+      <li>Consultório dentro do {esc(HOSPITAL)}</li>
+      <li>Planejamento virtual em 3D</li>
+      <li>Sedação com médico anestesiologista</li>
+    </ul>
+    <p class="hero-horario">{esc(HORARIO_TXT)}</p>
   </div>
 </div>
 
@@ -277,7 +305,7 @@ def gerar_home():
     <div class="grid etapas">
       <div><h3>Diagnóstico</h3><p>Exame clínico, história do paciente e exames de imagem definem o problema a ser tratado.</p></div>
       <div><h3>Planejamento</h3><p>Exames e modelos dentários são integrados para definir a indicação, as alternativas e a estratégia de tratamento.</p></div>
-      <div><h3>Tratamento</h3><p>Em consultório ou em ambiente hospitalar, conforme a complexidade do procedimento.</p></div>
+      <div><h3>Tratamento</h3><p>No consultório, com anestesia local ou sedação, ou no centro cirúrgico, com anestesia geral, conforme o porte da cirurgia.</p></div>
       <div><h3>Acompanhamento</h3><p>Consultas de revisão e orientações até a recuperação e a estabilização do resultado.</p></div>
     </div>
   </div>
@@ -286,7 +314,7 @@ def gerar_home():
 <section>
   <div class="wrap">
     <h2>Cirurgia com conforto e segurança</h2>
-    <p class="lead">O consultório fica dentro do {esc(HOSPITAL)}. Quando indicado, a cirurgia é feita com sedação endovenosa, conduzida por médico anestesiologista em ambiente hospitalar, de acordo com a complexidade do procedimento e as necessidades de cada paciente.</p>
+    <p class="lead">A maioria das cirurgias é feita no próprio consultório, com anestesia local. Para quem tem muita ansiedade ou para cirurgias mais longas, como a de vários sisos, existe a opção de sedação endovenosa, feita por médico anestesiologista ali mesmo no consultório, que fica dentro do {esc(HOSPITAL)}. Sedação não é anestesia geral: o paciente fica relaxado e confortável, respira sozinho e vai para casa no mesmo dia.</p>
     <a class="btn btn-escuro" href="/sedacao-e-ambiente-hospitalar/">Conhecer as opções de sedação</a>
   </div>
 </section>
@@ -315,24 +343,20 @@ def gerar_home():
   </div>
 </section>
 
-<section id="app" class="faixa">
-  <div class="wrap">
-    <h2>App do paciente</h2>
-    <p class="lead">Em desenvolvimento: um aplicativo exclusivo para os pacientes do consultório acompanharem o tratamento entre as consultas.</p>
-    <div class="card">
-      <ul>
-        <li>Alertas para manter os dentes separados ao longo do dia, no tratamento do apertamento</li>
-        <li>Diário da dor, com registro das crises, e diário do sono</li>
-        <li>Orientações de cuidados após as cirurgias</li>
-        <li>Aviso e confirmação de consultas</li>
-      </ul>
-      <p><a href="/privacidade.html">Política de privacidade do app</a></p>
-    </div>
-  </div>
-</section>
 
 <section>
   <div class="wrap texto">{faq_html(FAQ_HOME)}</div>
+</section>
+<section id="onde">
+  <div class="wrap duas">
+    <div>
+      <h2>Onde fica</h2>
+      <p>{esc(HOSPITAL)}<br>{esc(ENDERECO['rua'])} · {esc(ENDERECO['bairro'])}, {esc(ENDERECO['cidade'])}</p>
+      <p><strong>Horário:</strong> {esc(HORARIO_TXT)}</p>
+      <p><a href="{MAPA}">Abrir no Google Maps</a></p>
+    </div>
+    <iframe class="mapa" src="{MAPA_EMBED}" title="Mapa: consultório no Hospital São Lucas, Av. João Gualberto, 1946, Curitiba" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
 </section>
 {cta("Agende uma avaliação")}"""
     dados = [
@@ -363,7 +387,7 @@ def gerar_sobre():
   <img class="foto-perfil" src="/img/dr-daniel-negrelle.webp" alt="Dr. Daniel Bonato Negrelle, especialista em Cirurgia e Traumatologia Bucomaxilofacial em Curitiba" width="390" height="390">
   <h2>Atuação</h2>
   <p>O Dr. Daniel Negrelle dedica-se ao diagnóstico, ao planejamento e ao tratamento de casos da face, dos maxilares e da articulação temporomandibular, com atenção especial à <a href="/cirurgia-ortognatica/">cirurgia ortognática</a>, à <a href="/dtm-atm-dor-orofacial/">DTM e às alterações da ATM</a> e ao <a href="/trauma-facial-fraturas/">trauma facial</a>. Também realiza <a href="/sisos-cirurgia-oral/">cirurgias de sisos</a> e cirurgia oral, <a href="/implantes-enxertos/">implantes, enxertos ósseos e próteses sobre implantes</a>, da cirurgia guiada à prótese feita por escaneamento intraoral, o tratamento de <a href="/patologias-dos-maxilares/">patologias dos maxilares</a> e a <a href="/mentoplastia/">mentoplastia</a>.</p>
-  <p>O consultório fica dentro do {esc(HOSPITAL)}, o que integra o atendimento ambulatorial à estrutura hospitalar onde são realizadas as cirurgias de maior porte e o tratamento das fraturas da face. Quando indicado, procedimentos são feitos com <a href="/sedacao-e-ambiente-hospitalar/">sedação endovenosa conduzida por médico anestesiologista</a>.</p>
+  <p>O consultório fica dentro do {esc(HOSPITAL)}, e as cirurgias de maior porte, como a ortognática e o tratamento das fraturas da face, são feitas no centro cirúrgico do mesmo hospital, com anestesia geral. No consultório, os procedimentos podem ser feitos com anestesia local ou com <a href="/sedacao-e-ambiente-hospitalar/">sedação endovenosa conduzida por médico anestesiologista</a>.</p>
 </section>
 <section>
   <h2>Formação</h2>
@@ -413,6 +437,7 @@ def gerar_contato():
       <div><dt>E-mail</dt><dd><a href="mailto:{EMAIL}">{esc(EMAIL)}</a></dd></div>
     </dl>
   </div>
+  <iframe class="mapa" src="{MAPA_EMBED}" title="Mapa: consultório no Hospital São Lucas, Av. João Gualberto, 1946, Curitiba" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
   <h2>O consultório</h2>
   <p>O consultório fica dentro do Hospital São Lucas, em Curitiba.</p>
   <div class="fotos">
